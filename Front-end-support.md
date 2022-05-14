@@ -1,1 +1,1 @@
- Android OS
+ Android OS,  will use Python for programming language
