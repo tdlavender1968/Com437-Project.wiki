@@ -1,1 +1,1 @@
-This application will be developed for the Android OS and added to the Android store
+This application will be developed for the Android OS using Java and added to the Android store
