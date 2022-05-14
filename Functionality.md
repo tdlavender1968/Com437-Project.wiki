@@ -1,6 +1,3 @@
- Press the button in the app and it will rotate between various paratrooper sayings.
+ Press the button in the app and it will say the following
 
-"Hooah"
-"Airborne"
-"Feet and Knees together"
-"Get your head out of your fourth point of contact"
+"Airborne all the way"
