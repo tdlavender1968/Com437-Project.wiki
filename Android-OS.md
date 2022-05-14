@@ -1,0 +1,1 @@
+This application will be developed for the Android OS and added to the Android store
